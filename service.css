@@ -1,0 +1,108 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin:0;
+  background: linear-gradient(to right,#f9f3d2,#d2f3f0);
+  color:#222;
+}
+
+
+header {
+  background:#ff9800;
+  color:white;
+  text-align:center;
+  padding:25px;
+  animation:headerBounce 2s infinite alternate;
+}
+@keyframes headerBounce {
+  0% {transform: translateY(0);}
+  100% {transform: translateY(-5px);}
+}
+header h1 {margin:0;font-size:2.4em;}
+header p {margin:5px 0;font-size:1.2em;}
+
+
+main.services-page {
+  width: 85%;
+  max-width:1000px;
+  margin:20px auto;
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+section {margin-bottom:30px;}
+h2 {
+  color:#ff9800;
+  border-bottom:2px solid #ff9800;
+  padding-bottom:5px;
+}
+ul {padding-left:20px;}
+ul li {
+  margin:6px 0;
+  font-size:1.1em;
+  transition: all 0.3s ease;
+}
+ul li:hover {
+  color:#ff9800;
+  transform: scale(1.05);
+}
+ul li::before {
+  content: "✨ ";
+  display:inline-block;
+  animation:float 3s ease-in-out infinite alternate;
+}
+@keyframes float {
+  0% { transform: translateY(0);}
+  100% { transform: translateY(-5px);}
+}
+
+
+form.reservation label {
+  display:block;
+  margin:8px 0;
+}
+form.reservation input[type="text"],
+form.reservation select {
+  padding:6px;
+  border-radius:5px;
+  border:1px solid #ccc;
+  width:50%;
+  transition: all 0.3s ease;
+}
+form.reservation input[type="text"]:focus,
+form.reservation select:focus {
+  border-color:#ff9800;
+  transform: scale(1.02);
+}
+form.reservation input[type="submit"] {
+  margin-top:12px;
+  padding:10px 20px;
+  background:#ff9800;
+  color:white;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:bold;
+  transition: all 0.3s ease;
+}
+form.reservation input[type="submit"]:hover {
+  background:#e67c00;
+  transform: scale(1.05);
+}
+
+
+footer {
+  text-align:center;
+  padding:18px;
+  background:#ff9800;
+  color:white;
+  margin-top:25px;
+  animation:footerBounce 2s infinite alternate;
+}
+@keyframes footerBounce {
+  0% {transform: translateY(0);}
+  100% {transform: translateY(-3px);}
+}

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Voyage Dream — Égypte</title>
+  <link rel="stylesheet" href="maroc.css">
+</head>
+<body>
+
+  <header>
+    <h1>🇪🇬 Voyage Égypte — Histoire et Désert</h1>
+    <p>Infos, attractions, et réservation de billet.</p>
+  </header>
+
+  <main class="maroc-page">
+
+    <section class="info">
+      <h2>Informations générales & Prix indicatifs des billets</h2>
+      <table class="gen-table">
+        <tr><td>Capitale</td><td>Le Caire</td></tr>
+        <tr><td>Langues</td><td>Arabe</td></tr>
+        <tr><td>Devise</td><td>Livre égyptienne (EGP)</td></tr>
+      </table>
+
+      <h3>Prix indicatifs aller-simple (par personne)</h3>
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>Classe</th>
+            <th>Prix (TND → EGP) ≈</th>
+            <th>Remarque</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Économique</td><td>≈ 3000 EGP</td><td>Tarif standard</td></tr>
+          <tr><td>Affaires</td><td>≈ 5500 EGP</td><td>Plus d'espace & services</td></tr>
+          <tr><td>Première</td><td>≈ 9000 EGP</td><td>Confort premium</td></tr>
+        </tbody>
+      </table>
+      <p class="note">*Prix indicatifs — pour présentation en classe.</p>
+    </section>
+
+    <section class="billet">
+      <h2>Réserver votre billet ✈️</h2>
+      <form class="reservation" action="#" method="post" onsubmit="return false;">
+        <label>Nom: <input type="text" name="nom" placeholder="Votre nom" required></label>
+        <label>Prénom: <input type="text" name="prenom" placeholder="Votre prénom" required></label>
+        <label>Date de départ: <input type="date" name="depart" required></label>
+        <label>Ville de départ:
+          <select name="ville_depart">
+            <option>Tunis</option>
+            <option>Paris</option>
+            <option>Bruxelles</option>
+          </select>
+        </label>
+
+        <fieldset class="class-field">
+          <legend>Choisir la classe (prix affichés)</legend>
+          <label class="class-option">
+            <input type="radio" name="classe" value="eco" checked>
+            <span class="label-text">Économique — <strong>3000 EGP</strong></span>
+          </label>
+          <label class="class-option">
+            <input type="radio" name="classe" value="bus">
+            <span class="label-text">Affaires — <strong>5500 EGP</strong></span>
+          </label>
+          <label class="class-option">
+            <input type="radio" name="classe" value="prem">
+            <span class="label-text">Première — <strong>9000 EGP</strong></span>
+          </label>
+        </fieldset>
+
+        <label>Nombre de passagers:
+          <select name="passagers">
+            <option>1</option><option>2</option><option>3</option><option>4</option>
+          </select>
+        </label>
+
+        <div class="submit-row">
+          <!-- زر يفتح popup -->
+          <label for="popup" class="btn-reserve">stimuler la reservation 🎟️</label>
+          <small class="hint">Formulaire fictif — sans envoi.</small>
+        </div>
+      </form>
+    </section>
+
+    <section class="gallery">
+      <h2>Visitez — Photos d'Égypte</h2>
+      <div class="thumbs">
+        <a href="#img1"><img src="pyramide.jpg" alt="Pyramides de Gizeh" loading="lazy"></a>
+        <a href="#img2"><img src="sphinks.jpg" alt="Sphinx" loading="lazy"></a>
+        <a href="#img3"><img src="nil.webp" alt="Fleuve Nil" loading="lazy"></a>
+        <a href="#img4"><img src="louksor.jpeg" alt="Louxor — Temple" loading="lazy"></a>
+        <a href="#img5"><img src="elksendre.jpg" alt="Alexandrie — Méditerranée" loading="lazy"></a>
+        <a href="#img6"><img src="oasis.webp" alt="Oasis de Siwa" loading="lazy"></a>
+      </div>
+
+      <div id="img1" class="lightbox"><a href="#_" class="close">×</a><img src="pyramide.jpg" alt="Pyramides"><p class="caption">Pyramides de Gizeh — symbole antique.</p></div>
+      <div id="img2" class="lightbox"><a href="#_" class="close">×</a><img src="sphinks.jpg" alt="Sphinx"><p class="caption">Sphinx — mystère et histoire.</p></div>
+      <div id="img3" class="lightbox"><a href="#_" class="close">×</a><img src="nil.webp" alt="Nil"><p class="caption">Fleuve Nil — cœur de la civilisation.</p></div>
+      <div id="img4" class="lightbox"><a href="#_" class="close">×</a><img src="louksor.jpeg" alt="Louxor"><p class="caption">Louxor — temples et tombeaux royaux.</p></div>
+      <div id="img5" class="lightbox"><a href="#_" class="close">×</a><img src="elksendre.jpg" alt="Alexandrie"><p class="caption">Alexandrie — bord de Méditerranée.</p></div>
+      <div id="img6" class="lightbox"><a href="#_" class="close">×</a><img src="oasis.webp" alt="Siwa"><p class="caption">Oasis de Siwa — désert et tranquillité.</p></div>
+    </section>
+
+    <section class="attractions">
+      <h2>Principales attractions</h2>
+      <ul>
+        <li>Pyramides de Gizeh et Sphinx</li>
+        <li>Fleuve Nil et croisières</li>
+        <li>Louxor — temples et vallée des rois</li>
+        <li>Alexandrie — Méditerranée et bibliothèque antique</li>
+        <li>Oasis de Siwa — désert et culture berbère</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2025 Voyage Dream — Égypte | Fait avec ❤️ par Hanin
+  </footer>
+
+  <p><a href="index.html" class="retour">⬅️ Retour à l'accueil</a></p>
+
+  <!-- ===== POPUP CSS ONLY ===== -->
+  <input type="checkbox" id="popup">
+  <div class="popup-overlay">
+    <div class="popup-box">
+      <h2>Bon voyage ! ✈️</h2>
+      <p>Votre réservation a été prise avec succès.</p>
+      <a href="index.html" class="ok-btn">OK</a>
+    </div>
+  </div>
+
+</body>
+</html>

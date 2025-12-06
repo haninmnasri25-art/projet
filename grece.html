@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Voyage Dream — Grèce</title>
+  <link rel="stylesheet" href="maroc.css">
+</head>
+<body>
+
+  <header>
+    <h1>🇬🇷 Voyage Grèce — Soleil et Antiquité</h1>
+    <p>Infos, attractions, et réservation de billet.</p>
+  </header>
+
+  <main class="maroc-page">
+
+    <section class="info">
+      <h2>Informations générales & Prix indicatifs des billets</h2>
+      <table class="gen-table">
+        <tr><td>Capitale</td><td>Athènes</td></tr>
+        <tr><td>Langues</td><td>Grec</td></tr>
+        <tr><td>Devise</td><td>Euro (€)</td></tr>
+      </table>
+
+      <h3>Prix indicatifs aller-simple (par personne)</h3>
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>Classe</th>
+            <th>Prix (TND → €) ≈</th>
+            <th>Remarque</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Économique</td><td>≈ 600 €</td><td>Tarif standard</td></tr>
+          <tr><td>Affaires</td><td>≈ 1100 €</td><td>Plus d'espace & services</td></tr>
+          <tr><td>Première</td><td>≈ 1800 €</td><td>Confort premium</td></tr>
+        </tbody>
+      </table>
+      <p class="note">*Prix indicatifs — pour présentation en classe.</p>
+    </section>
+
+    <section class="billet">
+      <h2>Réserver votre billet ✈️</h2>
+      <form class="reservation" action="#" method="post" onsubmit="return false;">
+        <label>Nom: <input type="text" name="nom" placeholder="Votre nom" required></label>
+        <label>Prénom: <input type="text" name="prenom" placeholder="Votre prénom" required></label>
+        <label>Date de départ: <input type="date" name="depart" required></label>
+        <label>Ville de départ:
+          <select name="ville_depart">
+            <option>Tunis</option>
+            <option>Paris</option>
+            <option>Bruxelles</option>
+          </select>
+        </label>
+
+        <fieldset class="class-field">
+          <legend>Choisir la classe (prix affichés)</legend>
+          <label class="class-option">
+            <input type="radio" name="classe" value="eco" checked>
+            <span class="label-text">Économique — <strong>600 €</strong></span>
+          </label>
+          <label class="class-option">
+            <input type="radio" name="classe" value="bus">
+            <span class="label-text">Affaires — <strong>1100 €</strong></span>
+          </label>
+          <label class="class-option">
+            <input type="radio" name="classe" value="prem">
+            <span class="label-text">Première — <strong>1800 €</strong></span>
+          </label>
+        </fieldset>
+
+        <label>Nombre de passagers:
+          <select name="passagers">
+            <option>1</option><option>2</option><option>3</option><option>4</option>
+          </select>
+        </label>
+
+        <div class="submit-row">
+          <!-- Bouton qui déclenche le popup CSS only -->
+          <label for="popup" class="btn-reserve">stimuler la reservation 🎟️</label>
+          <small class="hint">Formulaire fictif — sans envoi.</small>
+        </div>
+      </form>
+    </section>
+
+    <section class="gallery">
+      <h2>Visitez — Photos de Grèce</h2>
+      <div class="thumbs">
+        <a href="#img1"><img src="athene.webp" alt="Athènes — Parthénon" loading="lazy"></a>
+        <a href="#img2"><img src="santorin.webp" alt="Santorin — Maisons blanches" loading="lazy"></a>
+        <a href="#img3"><img src="mykonos.webp" alt="Mykonos — Plages" loading="lazy"></a>
+        <a href="#img4"><img src="delphi.jpg" alt="Delphes — Ruines" loading="lazy"></a>
+        <a href="#img5"><img src="crete.webp" alt="Crète — Villages" loading="lazy"></a>
+        <a href="#img6"><img src="rhodes.webp" alt="Rhodes — Forteresse" loading="lazy"></a>
+      </div>
+    </section>
+
+    <section class="attractions">
+      <h2>Principales attractions</h2>
+      <ul>
+        <li>Athènes — Parthénon, Acropole, Plaka</li>
+        <li>Santorin — Maisons blanches et volcans</li>
+        <li>Mykonos — Plages et vie nocturne</li>
+        <li>Delphes — Site archéologique antique</li>
+        <li>Crète — Villages et paysages</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2025 Voyage Dream — Grèce | Fait avec ❤️ par Hanin
+  </footer>
+
+  <!-- ================= Popup CSS only ================= -->
+  <input type="checkbox" id="popup">
+  <div class="popup-overlay">
+    <div class="popup-box">
+      <h2>Bon voyage ! ✈️</h2>
+      <p>Votre réservation a été prise avec succès.</p>
+      
+      <a href="index.html" class="ok-btn">OK</a>
+    </div>
+  </div>
+
+  <p><a href="index.html" class="retour">⬅️ Retour à l'accueil</a></p>
+
+</body>
+</html>
+
+

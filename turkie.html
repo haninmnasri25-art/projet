@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Voyage Dream — Turquie</title>
+  <link rel="stylesheet" href="maroc.css">
+</head>
+<body>
+
+  <header>
+    <h1>🇹🇷 Voyage Turquie — Entre Orient et Méditerranée</h1>
+    <p>Infos, attractions, et réservation de billet.</p>
+  </header>
+
+  <main class="maroc-page">
+
+    <section class="info">
+      <h2>Informations générales & Prix indicatifs des billets</h2>
+      <table class="gen-table">
+        <tr><td>Capitale</td><td>Ankara</td></tr>
+        <tr><td>Langues</td><td>Turc</td></tr>
+        <tr><td>Devise</td><td>Livre turque (TRY)</td></tr>
+      </table>
+
+      <h3>Prix indicatifs aller-simple (par personne)</h3>
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>Classe</th>
+            <th>Prix (TND → TRY) ≈</th>
+            <th>Remarque</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Économique</td><td>≈ 4000 TRY</td><td>Tarif standard</td></tr>
+          <tr><td>Affaires</td><td>≈ 7200 TRY</td><td>Plus d'espace & services</td></tr>
+          <tr><td>Première</td><td>≈ 12000 TRY</td><td>Confort premium</td></tr>
+        </tbody>
+      </table>
+      <p class="note">*Prix indicatifs — pour présentation en classe.</p>
+    </section>
+
+    <section class="billet">
+      <h2>Réserver votre billet ✈️</h2>
+      <form class="reservation" action="#" method="post" onsubmit="return false;">
+        <label>Nom: <input type="text" name="nom" placeholder="Votre nom" required></label>
+        <label>Prénom: <input type="text" name="prenom" placeholder="Votre prénom" required></label>
+        <label>Date de départ: <input type="date" name="depart" required></label>
+        <label>Ville de départ:
+          <select name="ville_depart">
+            <option>Tunis</option>
+            <option>Paris</option>
+            <option>Bruxelles</option>
+          </select>
+        </label>
+
+        <fieldset class="class-field">
+          <legend>Choisir la classe (prix affichés)</legend>
+          <label class="class-option">
+            <input type="radio" name="classe" value="eco" checked>
+            <span class="label-text">Économique — <strong>4000 TRY</strong></span>
+          </label>
+          <label class="class-option">
+            <input type="radio" name="classe" value="bus">
+            <span class="label-text">Affaires — <strong>7200 TRY</strong></span>
+          </label>
+          <label class="class-option">
+            <input type="radio" name="classe" value="prem">
+            <span class="label-text">Première — <strong>12000 TRY</strong></span>
+          </label>
+        </fieldset>
+
+        <label>Nombre de passagers:
+          <select name="passagers">
+            <option>1</option><option>2</option><option>3</option><option>4</option>
+          </select>
+        </label>
+
+        <div class="submit-row">
+          <!-- زر يفتح popup -->
+          <label for="popup" class="btn-reserve">stimuler la reservation 🎟️</label>
+          <small class="hint">Formulaire fictif — sans envoi.</small>
+        </div>
+      </form>
+    </section>
+
+    <section class="gallery">
+      <h2>Visitez — Photos de Turquie</h2>
+      <div class="thumbs">
+        <a href="#img1"><img src="mosque.jpg" alt="Istanbul — Mosquée Bleue" loading="lazy"></a>
+        <a href="#img2"><img src="Capadocia-scaled-1.jpeg" alt="Cappadoce — Montgolfières" loading="lazy"></a>
+        <a href="#img3"><img src="antalya.webp" alt="Antalya — Plages" loading="lazy"></a>
+        <a href="#img4"><img src="ephese.jpg" alt="Éphèse — Ruines" loading="lazy"></a>
+        <a href="#img5"><img src="pamukale.jpg" alt="Pamukkale — Terrasses" loading="lazy"></a>
+        <a href="#img6"><img src="bodrum.jpg" alt="Bodrum — Château" loading="lazy"></a>
+      </div>
+
+      <div id="img1" class="lightbox"><a href="#_" class="close">×</a><img src="mosque.jpg" alt="Istanbul"><p class="caption">Istanbul — Mosquée Bleue et Bosphore.</p></div>
+      <div id="img2" class="lightbox"><a href="#_" class="close">×</a><img src="Capadocia-scaled-1.jpeg" alt="Cappadoce"><p class="caption">Cappadoce — Montgolfières et paysages.</p></div>
+      <div id="img3" class="lightbox"><a href="#_" class="close">×</a><img src="antalya.webp" alt="Antalya"><p class="caption">Antalya — plages méditerranéennes.</p></div>
+      <div id="img4" class="lightbox"><a href="#_" class="close">×</a><img src="ephese.jpg" alt="Éphèse"><p class="caption">Éphèse — ruines antiques.</p></div>
+      <div id="img5" class="lightbox"><a href="#_" class="close">×</a><img src="pamukale.jpg" alt="Pamukkale"><p class="caption">Pamukkale — terrasses de travertin.</p></div>
+      <div id="img6" class="lightbox"><a href="#_" class="close">×</a><img src="bodrum.jpg" alt="Bodrum"><p class="caption">Bodrum — château et bord de mer.</p></div>
+    </section>
+
+    <section class="attractions">
+      <h2>Principales attractions</h2>
+      <ul>
+        <li>Istanbul — Mosquée Bleue, Bosphore, Grand Bazar</li>
+        <li>Cappadoce — Montgolfières, vallées, villages</li>
+        <li>Antalya — plages et stations balnéaires</li>
+        <li>Éphèse — ruines antiques et théâtre romain</li>
+        <li>Pamukkale — piscines naturelles et terrasses blanches</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2025 Voyage Dream — Turquie | Fait avec ❤️ par Hanin
+  </footer>
+
+  <p><a href="index.html" class="retour">⬅️ Retour à l'accueil</a></p>
+
+  <!-- ===== POPUP CSS ONLY ===== -->
+  <input type="checkbox" id="popup">
+  <div class="popup-overlay">
+    <div class="popup-box">
+      <h2>Bon voyage ! ✈️</h2>
+      <p>Votre réservation a été prise avec succès.</p>
+      <a href="index.html" class="ok-btn">OK</a>
+    </div>
+  </div>
+
+</body>
+</html>

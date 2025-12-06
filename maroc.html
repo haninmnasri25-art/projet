@@ -1,0 +1,205 @@
+<!DOCTYPE html> 
+<html lang="fr"> 
+<head>
+  <meta charset="utf-8"> 
+  <title>Voyage Dream — Maroc</title> 
+  <link rel="stylesheet" href="maroc.css"> 
+</head>
+
+<body>
+
+  <!-- ==== EN-TÊTE DE LA PAGE ==== -->
+  <header>
+    <h1>🇲🇦 Voyage Maroc — Découvre le royaume</h1>
+    <p>Infos, attractions, et réservation de billet .</p>
+  </header>
+
+  <!-- ==== CONTENU PRINCIPAL ==== -->
+  <main class="maroc-page">
+
+    <!-- ==== SECTION INFORMATIONS ==== -->
+    <section class="info">
+      <h2>Informations générales & Prix indicatifs des billets</h2>
+
+      <table class="gen-table">
+        <tr><td>Capitale</td><td>Rabat</td></tr>
+        <tr><td>Langues</td><td>Arabe, Amazigh, Français</td></tr>
+        <tr><td>Devise</td><td>Dirham (MAD)</td></tr>
+      </table>
+
+      <h3>Prix indicatifs aller-simple (par personne)</h3>
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>Classe</th>
+            <th>Prix (TND → MAD) ≈</th>
+            <th>Remarque</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Économique</td><td>≈ 2200 MAD</td><td>Tarif standard</td></tr>
+          <tr><td>Affaires</td><td>≈ 4200 MAD</td><td>Plus d'espace & services</td></tr>
+          <tr><td>Première</td><td>≈ 7600 MAD</td><td>Confort premium</td></tr>
+        </tbody>
+      </table>
+
+      <p class="note">*Les prix sont indicatifs...</p>
+    </section>
+
+    
+    <!-- ==== FORMULAIRE DE RÉSERVATION ==== -->
+    <section class="billet">
+      <h2>Réserver votre billet ✈️</h2>
+
+      <form class="reservation" action="#" method="post" onsubmit="return false;">
+
+        <label>Nom:
+          <input type="text" name="nom" placeholder="Votre nom" required>
+        </label>
+
+        <label>Prénom:
+          <input type="text" name="prenom" placeholder="Votre prénom" required>
+        </label>
+
+        <label>Date de départ:
+          <input type="date" name="depart" required>
+        </label>
+
+        <label>Ville de départ:
+          <select name="ville_depart">
+            <option>Tunis</option>
+            <option>Paris</option>
+            <option>Bruxelles</option>
+          </select>
+        </label>
+
+        <fieldset class="class-field">
+          <legend>Choisir la classe (prix affichés)</legend>
+
+          <label class="class-option">
+            <input type="radio" name="classe" value="eco" checked>
+            <span class="label-text">Économique — <strong>2200 MAD</strong></span>
+          </label>
+
+          <label class="class-option">
+            <input type="radio" name="classe" value="bus" required>
+            <span class="label-text">Affaires — <strong>4200 MAD</strong></span>
+          </label>
+
+          <label class="class-option">
+            <input type="radio" name="classe" value="prem">
+            <span class="label-text">Première — <strong>7600 MAD</strong></span>
+          </label>
+        </fieldset>
+
+        <label>Nombre de passagers:
+          <select name="passagers">
+            <option>1</option><option>2</option><option>3</option><option>4</option>
+          </select>
+        </label>
+
+        <!-- ==================== MODIFICATION ==================== -->
+        <!-- نبدّل الرابط إلى checkbox باش نخلي CSS يظهر popup -->
+        <div class="submit-row">
+          <label for="popup" class="btn-reserve">stimuler la reservation 🎟️</label>
+          <small class="hint">Formulaire fictif — sans envoi.</small>
+        </div>
+        <!-- ======================================================== -->
+
+      </form>
+    </section>
+
+    
+    <!-- ==== GALERIE ==== -->
+    <section class="gallery">
+      <h2>Visitez — Photos du Maroc</h2>
+
+      <div class="thumbs">
+        <a href="#img1"><img src="marakch.webp" alt="Marrakech — Souks" loading="lazy"></a>
+        <a href="#img2"><img src="casablanca.png" alt="Casablanca — Corniche" loading="lazy"></a>
+        <a href="#img3"><img src="fés.webp" alt="Fès — Médina" loading="lazy"></a>
+        <a href="#img4"><img src="essaouria.webp" alt="Essaouira — Port" loading="lazy"></a>
+        <a href="#img5"><img src="desert.jpg" alt="Sahara — Dunes" loading="lazy"></a>
+        <a href="#img6"><img src="chefchaouen.webp" alt="Chefchaouen — Ville bleue" loading="lazy"></a>
+      </div>
+
+      <!-- lightbox déjà existants -->
+      <div id="img1" class="lightbox">
+        <a href="#_" class="close">×</a>
+        <img src="marakch.webp">
+        <p class="caption">Marrakech — les souks colorés...</p>
+      </div>
+
+      <div id="img2" class="lightbox">
+        <a href="#_" class="close">×</a>
+        <img src="casablanca.png">
+        <p class="caption">Casablanca — corniche...</p>
+      </div>
+
+      <div id="img3" class="lightbox">
+        <a href="#_" class="close">×</a>
+        <img src="fés.webp">
+        <p class="caption">Fès — médina historique...</p>
+      </div>
+
+      <div id="img4" class="lightbox">
+        <a href="#_" class="close">×</a>
+        <img src="essaouria.webp">
+        <p class="caption">Essaouira — port...</p>
+      </div>
+
+      <div id="img5" class="lightbox">
+        <a href="#_" class="close">×</a>
+        <img src="desert.jpg">
+        <p class="caption">Sahara — excursions...</p>
+      </div>
+
+      <div id="img6" class="lightbox">
+        <a href="#_" class="close">×</a>
+        <img src="chefchaouen.webp">
+        <p class="caption">Chefchaouen — ville bleue...</p>
+      </div>
+
+    </section>
+
+    
+    <section class="attractions">
+      <h2>Principales attractions</h2>
+      <ul>
+        <li>Marrakech — souks, palais, jardins Majorelle</li>
+        <li>Fès — médina, tanneries et mosquées historiques</li>
+        <li>Sahara — bivouac, dunes et étoiles</li>
+        <li>Chefchaouen — maisons bleues</li>
+        <li>Casablanca — mosquée Hassan II</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2025 Voyage Dream — Maroc | Fait avec ❤️ par Hanin
+  </footer>
+
+  <p><a href="index.html" class="retour">⬅️ Retour à l'accueil</a></p>
+
+
+  <!-- ======================================================== -->
+  <!-- ================ POPUP BON VOYAGE (CSS ONLY) =========== -->
+  <!-- ======================================================== -->
+
+  <!-- checkbox masstour ycontroli popup -->
+  <input type="checkbox" id="popup">
+
+  <!-- overlay -->
+  <div class="popup-overlay">
+    <div class="popup-box">
+      <h2>Bon voyage ! ✈️</h2>
+      <p>Votre réservation a été prise avec succès.</p>
+
+      <!-- OK → retourne vers la page projet (sans JS) -->
+      <a href="index.html" class="ok-btn">OK</a>
+    </div>
+  </div>
+
+</body>
+</html>
